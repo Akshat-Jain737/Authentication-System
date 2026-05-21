@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlmodel
+alembic
+redis 
+fastapi-mail 
+passlib 
+pyjwt 
+cryptography 
+pymysql 
+user-agents 
+pydantic-settings
